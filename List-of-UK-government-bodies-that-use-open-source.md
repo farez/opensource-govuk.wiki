@@ -1,30 +1,30 @@
 Below is a list of local government bodies that use open source software. It includes the technologies used, and links to any public repo. This list exists to encourage sharing and collaboration between government users of open source. Please feel free to add to this wiki.
 
-# Local government
+# LOCAL GOV
 
 ## London Borough of Hammersmith and Fulham
 
-### Tech used
+**Tech used**
 
-Drupal: corporate site
+* Drupal: corporate site
 
 
 ## Royal Borough of Kensington and Chelsea
 
-### Tech used
+**Tech used**
 
-Drupal: corporate site, microsites
+* Drupal: corporate site, microsites
 
-### Public repo 
+**Public repo**
 
-https://github.com/RBKC-WCC-SharedIT
+* https://github.com/RBKC-WCC-SharedIT
 
 
 ## Westminster City Council
 
-### Tech used
+**Tech used**
 
-Drupal: corporate site, microsites
+* Drupal: corporate site, microsites
 
 
-# UK government
+# UK GOV
