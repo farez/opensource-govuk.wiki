@@ -1,3 +1,5 @@
+Below is a list of local government bodies that use open source software. It includes the technologies used, and links to any public repo. This list exists to encourage sharing and collaboration between government users of open source. Please feel free to add to this wiki.
+
 # Local government
 
 ## London Borough of Hammersmith and Fulham
