@@ -28,3 +28,14 @@ Below is a list of local government bodies that use open source software. It inc
 
 
 # CENTRAL GOV
+
+## HM Revenue and Customs
+
+**Tech used**
+
+* Drupal: intranet
+* Scala
+
+**Public repo**
+
+https://github.com/hmrc
