@@ -24,7 +24,8 @@ Below is a list of local government bodies that use open source software. It inc
 
 **Tech used**
 
-* Drupal: corporate site, microsites
+* Drupal: corporate site
+* Wordpress: microsites
 
 
 # CENTRAL GOV
