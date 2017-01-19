@@ -2,6 +2,12 @@ Below is a list of local government bodies that use open source software. It inc
 
 # LOCAL GOV
 
+## Devon County Council
+
+**Tech used**
+
+* Wordpress: Corporate sites, Intranet
+
 ## London Borough of Hammersmith and Fulham
 
 **Tech used**
